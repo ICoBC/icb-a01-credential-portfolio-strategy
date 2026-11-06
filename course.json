@@ -1,0 +1,33 @@
+{
+  "course_id": "ICB-A01",
+  "repository": "icb-a01-credential-portfolio-strategy",
+  "repository_url": "https://github.com/ICoBC/icb-a01-credential-portfolio-strategy",
+  "title": "Credential Portfolio Strategy",
+  "subtitle": "Architecture, governance and funding for a growing credential portfolio.",
+  "version": "1.0.0",
+  "series": "Advanced",
+  "skill": "Credential strategy and value",
+  "level": "4",
+  "level_name": "Assure",
+  "stage": "A",
+  "stage_name": "Ability",
+  "alignment_code": "ICSF-STRV-L4-A",
+  "badge_name": "Credential Portfolio Strategy (Ability, L4)",
+  "hours": "12",
+  "language": "en-GB",
+  "licence": "CC BY 4.0",
+  "licensor": "International Council on Badges and Credentials e.V.",
+  "web": "https://academy.icobc.net/courses/icb-a01/",
+  "parts": [
+    "About this course",
+    "Strategy alignment",
+    "Portfolio architecture",
+    "Governance",
+    "Partnerships and funding",
+    "Portfolio review",
+    "Assessment and badge",
+    "Sources and further reading"
+  ],
+  "final_questions": 12,
+  "practice_questions": 20
+}
