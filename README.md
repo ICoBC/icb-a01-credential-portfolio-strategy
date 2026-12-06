@@ -4,6 +4,7 @@ email:    info@icobc.net
 version:  1.0.0
 language: en
 narrator: UK English Female
+logo:     images/ICoBC_Logo_Colour.svg
 comment:  A practice course for leaders who design, govern, fund and review a growing credential portfolio that supports organisational strategy.
 @style
 :root { --icobc-navy:#02375B; --icobc-orange:#F78222; --icobc-cyan:#5DCAE7; --icobc-lime:#B1CF37; --icobc-mist:#F1F5F8; --icobc-line:#D8E2E9; --icobc-muted:#4F6576; }
@@ -116,8 +117,6 @@ Skills-based hiring and internal mobility are widely discussed, and practice var
 
 Credentials provide the evidence layer. A skills taxonomy says which skills matter. A credential gives a reliable, portable record that a person has shown a skill under defined conditions. Your portfolio strategy should state which skills it gives evidence for and for which decisions, for example hiring, promotion, project allocation or admission.
 
-<!-- VERIFY: Before publishing, confirm that no newer cohort-specific data on skills-based hiring needs to be referenced. This course deliberately makes no quantitative claims about adoption. -->
-
 ### Turning goals into portfolio principles
 
 Principles help you say no. Write three to six rules that every credential in the portfolio must meet. Examples:
@@ -140,30 +139,7 @@ Leaders need clear choices. Typical trade-offs in portfolio strategy:
 
 State each trade-off with the evidence you have and the option you recommend. This is the advisory part of the L4 skill.
 
-<svg viewBox="0 0 800 450" width="100%" role="img" xmlns="http://www.w3.org/2000/svg">
-  <title>From strategy to portfolio goals</title>
-  <desc>Three stacked boxes with arrows pointing down: organisational strategy, portfolio goals with audience and evidence, and credential decisions. A side box lists portfolio principles that guide the decisions.</desc>
-  <rect x="0" y="0" width="800" height="450" fill="#FFFFFF"/>
-  <rect x="40" y="30" width="420" height="80" rx="6" fill="#F78222" stroke="#02375B" stroke-width="2"/>
-  <text x="250" y="65" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="18" fill="#02375B" font-weight="bold">Organisational strategy</text>
-  <text x="250" y="90" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Talent plan or academic strategy</text>
-  <line x1="250" y1="110" x2="250" y2="150" stroke="#02375B" stroke-width="2"/>
-  <polygon points="242,148 258,148 250,162" fill="#02375B"/>
-  <rect x="40" y="165" width="420" height="100" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
-  <text x="250" y="200" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="18" fill="#02375B" font-weight="bold">Portfolio goals</text>
-  <text x="250" y="226" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Audience, evidence needed,</text>
-  <text x="250" y="246" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">direction of change</text>
-  <line x1="250" y1="265" x2="250" y2="305" stroke="#02375B" stroke-width="2"/>
-  <polygon points="242,303 258,303 250,317" fill="#02375B"/>
-  <rect x="40" y="320" width="420" height="80" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
-  <text x="250" y="355" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="18" fill="#02375B" font-weight="bold">Credential decisions</text>
-  <text x="250" y="380" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Build, buy, recognise or decline</text>
-  <rect x="520" y="165" width="240" height="100" rx="6" fill="#FFFFFF" stroke="#02375B" stroke-width="2"/>
-  <text x="640" y="200" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B" font-weight="bold">Portfolio principles</text>
-  <text x="640" y="226" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576">Rules that guide every</text>
-  <text x="640" y="246" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576">credential decision</text>
-  <line x1="460" y1="215" x2="520" y2="215" stroke="#02375B" stroke-width="2" stroke-dasharray="6 4"/>
-</svg>
+![From strategy to portfolio goals](images/fig-01-from-strategy-to-portfolio-g.svg)
 
 **Worked example: Two strategies, two portfolios**
 
@@ -273,9 +249,7 @@ Stackability means that smaller credentials can add up to a larger one. Decide e
 
 The Council Recommendation of 2022 on a European approach to micro-credentials is a stable reference. It describes a common understanding of micro-credentials and suggests elements that a micro-credential record should contain, such as the learning outcomes, the workload and the assessment method. If you work in or with the European Union, use it as a design reference. Watch for Commission implementation reporting and national transpositions, as these may change what applies in your country.
 
-Status as of November 2026; check before publishing.
-
-<!-- VERIFY: Check the current state of Commission implementation reporting and national transpositions of the 2022 Council Recommendation on micro-credentials before publishing. -->
+Status: November 2026.
 
 ### Avoiding overlap and gaps
 
@@ -287,24 +261,7 @@ Map your credentials against the skills your goals need. Use a simple grid with 
 
 Decide for each finding whether to merge, retire, build, buy or recognise from a partner.
 
-<svg viewBox="0 0 800 450" width="100%" role="img" xmlns="http://www.w3.org/2000/svg">
-  <title>Portfolio architecture in layers</title>
-  <desc>Four stacked horizontal layers from top to bottom: qualification layer, pathway layer, skill layer and foundation layer. Narrower layers at the top, wider at the bottom. A side arrow shows that effort and depth increase going up, and an opposite arrow shows that volume of earners increases going down.</desc>
-  <rect x="0" y="0" width="800" height="450" fill="#FFFFFF"/>
-  <rect x="220" y="30" width="360" height="75" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
-  <text x="400" y="60" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="18" fill="#02375B" font-weight="bold">Qualification layer</text>
-  <text x="400" y="84" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Formal awards, external rules</text>
-  <rect x="160" y="120" width="480" height="75" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
-  <text x="400" y="150" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="18" fill="#02375B" font-weight="bold">Pathway layer</text>
-  <text x="400" y="174" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Certificates that combine skill credentials</text>
-  <rect x="100" y="210" width="600" height="75" rx="6" fill="#F78222" stroke="#02375B" stroke-width="2"/>
-  <text x="400" y="240" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="18" fill="#02375B" font-weight="bold">Skill layer</text>
-  <text x="400" y="264" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Assessed micro-credentials with stated outcomes</text>
-  <rect x="40" y="300" width="720" height="75" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
-  <text x="400" y="330" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="18" fill="#02375B" font-weight="bold">Foundation layer</text>
-  <text x="400" y="354" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Small, quick credentials for single topics</text>
-  <text x="400" y="410" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576">Upwards: more depth and assurance. Downwards: more earners.</text>
-</svg>
+![Portfolio architecture in layers](images/fig-02-portfolio-architecture-in-la.svg)
 
 **Worked example: Layering the portfolio**
 
@@ -442,41 +399,7 @@ Plan for disagreement. Define a simple route: the unit raises an issue with the 
 
 Your portfolio may include credentials that other bodies issue, such as vendor-neutral industry certificates or partner micro-credentials. Decide how you recognise them. State the criteria, such as stated outcomes, assessment and the issuer's quality arrangements. Record the decision and the review date.
 
-<svg viewBox="0 0 800 450" width="100%" role="img" xmlns="http://www.w3.org/2000/svg">
-  <title>Governance roles chart</title>
-  <desc>An organisation-style chart. At the top is the executive sponsor. Below is the portfolio board. Under the board are the portfolio lead, quality assurer and data and technology steward. At the bottom are credential owners in several units. Lines connect each level to the next.</desc>
-  <rect x="0" y="0" width="800" height="450" fill="#FFFFFF"/>
-  <rect x="290" y="20" width="220" height="60" rx="6" fill="#02375B" stroke="#02375B" stroke-width="2"/>
-  <text x="400" y="56" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#FFFFFF" font-weight="bold">Executive sponsor</text>
-  <line x1="400" y1="80" x2="400" y2="115" stroke="#02375B" stroke-width="2"/>
-  <rect x="270" y="115" width="260" height="60" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
-  <text x="400" y="151" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B" font-weight="bold">Portfolio board</text>
-  <line x1="400" y1="175" x2="400" y2="200" stroke="#02375B" stroke-width="2"/>
-  <line x1="140" y1="200" x2="660" y2="200" stroke="#02375B" stroke-width="2"/>
-  <line x1="140" y1="200" x2="140" y2="225" stroke="#02375B" stroke-width="2"/>
-  <line x1="400" y1="200" x2="400" y2="225" stroke="#02375B" stroke-width="2"/>
-  <line x1="660" y1="200" x2="660" y2="225" stroke="#02375B" stroke-width="2"/>
-  <rect x="40" y="225" width="200" height="70" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
-  <text x="140" y="256" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B" font-weight="bold">Portfolio lead</text>
-  <text x="140" y="278" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Register and reviews</text>
-  <rect x="300" y="225" width="200" height="70" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
-  <text x="400" y="256" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B" font-weight="bold">Quality assurer</text>
-  <text x="400" y="278" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Independent checks</text>
-  <rect x="560" y="225" width="200" height="70" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
-  <text x="660" y="256" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B" font-weight="bold">Data steward</text>
-  <text x="660" y="278" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Standards and data</text>
-  <line x1="140" y1="295" x2="140" y2="330" stroke="#02375B" stroke-width="2"/>
-  <line x1="140" y1="330" x2="660" y2="330" stroke="#02375B" stroke-width="2"/>
-  <line x1="140" y1="330" x2="140" y2="350" stroke="#02375B" stroke-width="2"/>
-  <line x1="400" y1="330" x2="400" y2="350" stroke="#02375B" stroke-width="2"/>
-  <line x1="660" y1="330" x2="660" y2="350" stroke="#02375B" stroke-width="2"/>
-  <rect x="40" y="350" width="200" height="60" rx="6" fill="#FFFFFF" stroke="#02375B" stroke-width="2"/>
-  <text x="140" y="386" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Credential owner, unit A</text>
-  <rect x="300" y="350" width="200" height="60" rx="6" fill="#FFFFFF" stroke="#02375B" stroke-width="2"/>
-  <text x="400" y="386" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Credential owner, unit B</text>
-  <rect x="560" y="350" width="200" height="60" rx="6" fill="#FFFFFF" stroke="#02375B" stroke-width="2"/>
-  <text x="660" y="386" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Credential owner, unit C</text>
-</svg>
+![Governance roles chart](images/fig-03-governance-roles-chart.svg)
 
 **Worked example: A board for three units**
 
@@ -583,8 +506,6 @@ Think about who benefits and who can pay. Common sources include:
 - Sector or association funding, sometimes through levies or member contributions.
 - Partner contributions in cash or in kind, such as assessors' time or workplace tasks.
 
-<!-- VERIFY: Do not name specific public funding programmes in this course. Participants should check current programmes in their own country. -->
-
 Check the rules of any funding source. Some funders require open access, specific reporting or limits on fees. Your strategy should say how you meet these conditions.
 
 ### Pricing models
@@ -618,30 +539,7 @@ A short agreement helps. Cover:
 
 Seek legal advice for the final agreement, as the law differs by country.
 
-<svg viewBox="0 0 800 450" width="100%" role="img" xmlns="http://www.w3.org/2000/svg">
-  <title>Partners and funding around the portfolio</title>
-  <desc>A navy circle labelled portfolio sits at the centre. Three boxes surround it: employers in orange at the right, education providers in cyan at the lower left, and associations and public bodies in lime above. Each box has a short label describing what it brings. A fourth box at the bottom shows earners in navy outline with the word fees.</desc>
-  <rect x="0" y="0" width="800" height="450" fill="#FFFFFF"/>
-  <circle cx="400" cy="225" r="70" fill="#02375B" stroke="#02375B" stroke-width="2"/>
-  <text x="400" y="222" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#FFFFFF" font-weight="bold">Credential</text>
-  <text x="400" y="244" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#FFFFFF" font-weight="bold">portfolio</text>
-  <rect x="280" y="20" width="240" height="80" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
-  <text x="400" y="52" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B" font-weight="bold">Associations and policy</text>
-  <text x="400" y="76" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Standards, recognition, grants</text>
-  <line x1="400" y1="100" x2="400" y2="155" stroke="#02375B" stroke-width="2"/>
-  <rect x="540" y="185" width="240" height="80" rx="6" fill="#F78222" stroke="#02375B" stroke-width="2"/>
-  <text x="660" y="217" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B" font-weight="bold">Employers</text>
-  <text x="660" y="241" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Tasks, assessors, funding</text>
-  <line x1="470" y1="225" x2="540" y2="225" stroke="#02375B" stroke-width="2"/>
-  <rect x="20" y="185" width="240" height="80" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
-  <text x="140" y="217" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B" font-weight="bold">Education providers</text>
-  <text x="140" y="241" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Teaching, assessment, links</text>
-  <line x1="260" y1="225" x2="330" y2="225" stroke="#02375B" stroke-width="2"/>
-  <rect x="280" y="350" width="240" height="80" rx="6" fill="#FFFFFF" stroke="#02375B" stroke-width="2"/>
-  <text x="400" y="382" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B" font-weight="bold">Earners</text>
-  <text x="400" y="406" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Fees or free access</text>
-  <line x1="400" y1="295" x2="400" y2="350" stroke="#02375B" stroke-width="2"/>
-</svg>
+![Partners and funding around the portfolio](images/fig-04-partners-and-funding-around.svg)
 
 **Worked example: Funding mix**
 
@@ -765,30 +663,7 @@ Treat these outputs as drafts to check. Good practice includes:
 4. **Transparency:** record where AI supported an analysis, what data it used and what a person checked.
 5. **Explainability:** do not base a decision on a result that nobody can explain.
 
-<!-- VERIFY: Do not cite specific regulation on AI or data protection in this unit. Participants should check the law that applies to them. -->
-
-<svg viewBox="0 0 800 450" width="100%" role="img" xmlns="http://www.w3.org/2000/svg">
-  <title>Portfolio review cycle</title>
-  <desc>Three nested review levels shown as three horizontal boxes from top to bottom: strategy review yearly, portfolio review once or twice a year, and credential review on each review date. A side box shows data and AI-supported analytics feeding all three levels, with a note that people decide.</desc>
-  <rect x="0" y="0" width="800" height="450" fill="#FFFFFF"/>
-  <rect x="40" y="30" width="460" height="90" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
-  <text x="270" y="68" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="18" fill="#02375B" font-weight="bold">Strategy review</text>
-  <text x="270" y="94" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Sponsor, yearly or on strategy change</text>
-  <rect x="40" y="150" width="460" height="90" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
-  <text x="270" y="188" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="18" fill="#02375B" font-weight="bold">Portfolio review</text>
-  <text x="270" y="214" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Board, once or twice a year</text>
-  <rect x="40" y="270" width="460" height="90" rx="6" fill="#F78222" stroke="#02375B" stroke-width="2"/>
-  <text x="270" y="308" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="18" fill="#02375B" font-weight="bold">Credential review</text>
-  <text x="270" y="334" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Owner, on each review date</text>
-  <rect x="540" y="105" width="230" height="180" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
-  <text x="655" y="140" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B" font-weight="bold">Data and analytics</text>
-  <text x="655" y="170" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">KPIs, feedback,</text>
-  <text x="655" y="190" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">AI-supported drafts</text>
-  <text x="655" y="228" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576">People check and decide</text>
-  <line x1="540" y1="195" x2="500" y2="75" stroke="#02375B" stroke-width="2" stroke-dasharray="6 4"/>
-  <line x1="540" y1="195" x2="500" y2="195" stroke="#02375B" stroke-width="2" stroke-dasharray="6 4"/>
-  <line x1="540" y1="195" x2="500" y2="315" stroke="#02375B" stroke-width="2" stroke-dasharray="6 4"/>
-</svg>
+![Portfolio review cycle](images/fig-05-portfolio-review-cycle.svg)
 
 **Worked example: KPIs and a review calendar**
 
@@ -1061,13 +936,10 @@ A credential records an assessed achievement against stated outcomes. It does no
 
 ## Sources and further reading
 
-All sources below are official texts or framework owners. Check current versions before use. Status as of November 2026; check before publishing.
+All sources below are official texts or framework owners. Check current versions before use. Status: November 2026.
 
-- Council of the European Union. *Council Recommendation of 16 June 2022 on a European approach to micro-credentials for lifelong learning and employability.* Published in the Official Journal of the European Union. Search for the title on the EUR-Lex portal of the European Union. <!-- VERIFY: Confirm the date, the official title and the Official Journal reference before publishing. -->
-- European Commission. Reports on the implementation of the Council Recommendation on micro-credentials, where published. Check the website of the European Commission for current status. <!-- VERIFY: Confirm whether implementation reporting has been published and cite it only if confirmed. -->
-- National authorities. National transpositions or guidance on micro-credentials in your country. Check the website of your ministry for education or skills.
-- European Qualifications Framework (EQF). Documentation from the European Union on levels and use. Search for the title on the official website of the European Union. <!-- VERIFY: Confirm current official EQF documentation before publishing. -->
-- ICoBC. *ICoBC Credentialing Skills Framework (ICSF)*, skill STRV "Credential strategy and value", and the VRITE quality model. Available from ICoBC, info@icobc.net.
-- ICoBC. Course ICB-P21 *Building the Business Case for a Credential Programme*. Available from the ICoBC Kursbibliothek.
+- Council of the European Union. *Council Recommendation of 16 June 2022 on a European approach to micro-credentials for lifelong learning and employability.* Published in the Official Journal of the European Union. Search for the title on the EUR-Lex portal of the European Union.- European Commission. Reports on the implementation of the Council Recommendation on micro-credentials, where published. Check the website of the European Commission for current status.- National authorities. National transpositions or guidance on micro-credentials in your country. Check the website of your ministry for education or skills.
+- European Qualifications Framework (EQF). Documentation from the European Union on levels and use. Search for the title on the official website of the European Union.- ICoBC. *ICoBC Credentialing Skills Framework (ICSF)*, skill STRV "Credential strategy and value", and the VRITE quality model. Available from ICoBC, info@icobc.net.
+- ICoBC. Course ICB-P21 *Building the Business Case for a Credential Programme*. Available from the ICoBC course library.
 
-**Time-sensitive facts in this course:** the status of the Council Recommendation on micro-credentials, Commission implementation reporting and national transpositions. Status as of November 2026; check before publishing.
+**Time-sensitive facts in this course:** the status of the Council Recommendation on micro-credentials, Commission implementation reporting and national transpositions. Status: November 2026.

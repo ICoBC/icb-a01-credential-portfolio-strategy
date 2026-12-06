@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="800" height="450" viewBox="0 0 800 450" role="img" xmlns="http://www.w3.org/2000/svg">
+  <title>Governance roles chart</title>
+  <desc>An organisation-style chart. At the top is the executive sponsor. Below is the portfolio board. Under the board are the portfolio lead, quality assurer and data and technology steward. At the bottom are credential owners in several units. Lines connect each level to the next.</desc>
+  <rect x="0" y="0" width="800" height="450" fill="#FFFFFF"/>
+  <rect x="290" y="20" width="220" height="60" rx="6" fill="#02375B" stroke="#02375B" stroke-width="2"/>
+  <text x="400" y="56" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#FFFFFF" font-weight="bold">Executive sponsor</text>
+  <line x1="400" y1="80" x2="400" y2="115" stroke="#02375B" stroke-width="2"/>
+  <rect x="270" y="115" width="260" height="60" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
+  <text x="400" y="151" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B" font-weight="bold">Portfolio board</text>
+  <line x1="400" y1="175" x2="400" y2="200" stroke="#02375B" stroke-width="2"/>
+  <line x1="140" y1="200" x2="660" y2="200" stroke="#02375B" stroke-width="2"/>
+  <line x1="140" y1="200" x2="140" y2="225" stroke="#02375B" stroke-width="2"/>
+  <line x1="400" y1="200" x2="400" y2="225" stroke="#02375B" stroke-width="2"/>
+  <line x1="660" y1="200" x2="660" y2="225" stroke="#02375B" stroke-width="2"/>
+  <rect x="40" y="225" width="200" height="70" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
+  <text x="140" y="256" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B" font-weight="bold">Portfolio lead</text>
+  <text x="140" y="278" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Register and reviews</text>
+  <rect x="300" y="225" width="200" height="70" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
+  <text x="400" y="256" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B" font-weight="bold">Quality assurer</text>
+  <text x="400" y="278" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Independent checks</text>
+  <rect x="560" y="225" width="200" height="70" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
+  <text x="660" y="256" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B" font-weight="bold">Data steward</text>
+  <text x="660" y="278" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Standards and data</text>
+  <line x1="140" y1="295" x2="140" y2="330" stroke="#02375B" stroke-width="2"/>
+  <line x1="140" y1="330" x2="660" y2="330" stroke="#02375B" stroke-width="2"/>
+  <line x1="140" y1="330" x2="140" y2="350" stroke="#02375B" stroke-width="2"/>
+  <line x1="400" y1="330" x2="400" y2="350" stroke="#02375B" stroke-width="2"/>
+  <line x1="660" y1="330" x2="660" y2="350" stroke="#02375B" stroke-width="2"/>
+  <rect x="40" y="350" width="200" height="60" rx="6" fill="#FFFFFF" stroke="#02375B" stroke-width="2"/>
+  <text x="140" y="386" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Credential owner, unit A</text>
+  <rect x="300" y="350" width="200" height="60" rx="6" fill="#FFFFFF" stroke="#02375B" stroke-width="2"/>
+  <text x="400" y="386" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Credential owner, unit B</text>
+  <rect x="560" y="350" width="200" height="60" rx="6" fill="#FFFFFF" stroke="#02375B" stroke-width="2"/>
+  <text x="660" y="386" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Credential owner, unit C</text>
+</svg>

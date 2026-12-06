@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="800" height="450" viewBox="0 0 800 450" role="img" xmlns="http://www.w3.org/2000/svg">
+  <title>Portfolio review cycle</title>
+  <desc>Three nested review levels shown as three horizontal boxes from top to bottom: strategy review yearly, portfolio review once or twice a year, and credential review on each review date. A side box shows data and AI-supported analytics feeding all three levels, with a note that people decide.</desc>
+  <rect x="0" y="0" width="800" height="450" fill="#FFFFFF"/>
+  <rect x="40" y="30" width="460" height="90" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
+  <text x="270" y="68" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="18" fill="#02375B" font-weight="bold">Strategy review</text>
+  <text x="270" y="94" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Sponsor, yearly or on strategy change</text>
+  <rect x="40" y="150" width="460" height="90" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
+  <text x="270" y="188" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="18" fill="#02375B" font-weight="bold">Portfolio review</text>
+  <text x="270" y="214" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Board, once or twice a year</text>
+  <rect x="40" y="270" width="460" height="90" rx="6" fill="#F78222" stroke="#02375B" stroke-width="2"/>
+  <text x="270" y="308" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="18" fill="#02375B" font-weight="bold">Credential review</text>
+  <text x="270" y="334" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">Owner, on each review date</text>
+  <rect x="540" y="105" width="230" height="180" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
+  <text x="655" y="140" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B" font-weight="bold">Data and analytics</text>
+  <text x="655" y="170" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">KPIs, feedback,</text>
+  <text x="655" y="190" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B">AI-supported drafts</text>
+  <text x="655" y="228" text-anchor="middle" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576">People check and decide</text>
+  <line x1="540" y1="195" x2="500" y2="75" stroke="#02375B" stroke-width="2" stroke-dasharray="6 4"/>
+  <line x1="540" y1="195" x2="500" y2="195" stroke="#02375B" stroke-width="2" stroke-dasharray="6 4"/>
+  <line x1="540" y1="195" x2="500" y2="315" stroke="#02375B" stroke-width="2" stroke-dasharray="6 4"/>
+</svg>
